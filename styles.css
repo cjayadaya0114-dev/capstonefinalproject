@@ -1,35 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
-/**
- * Theme: Sonic Wave (Modern Dark Glassmorphism)
- * Context: Smart Noise Monitor System
- */
+
 
 :root {
-    /* --- Core Palette --- */
-    --bg-dark: #0f172a;       /* Deep Midnight Blue */
-    --bg-darker: #020617;     /* Almost Black */
     
-    /* --- Glassmorphism Variables --- */
+    --bg-dark: #0f172a;       
+    --bg-darker: #020617;     
+    
+    
     --glass-bg: rgba(15, 23, 42, 0.7);
     --glass-border: 1px solid rgba(255, 255, 255, 0.12);
     --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
     --glass-blur: blur(6px);
     
-    /* --- Typography --- */
-    --text-primary: #f1f5f9;  /* Bright White/Grey */
-    --text-secondary: #94a3b8; /* Muted Blue/Grey */
     
-    /* --- Status Indicators (Neon Glow) --- */
-    --status-safe: #22d3ee;    /* Cyan Glow */
-    --status-warning: #fbbf24; /* Amber Glow */
-    --status-critical: #f43f5e; /* Rose Glow */
+    --text-primary: #f1f5f9;  
+    --text-secondary: #94a3b8; 
     
-    /* --- Gradients --- */
+    
+    --status-safe: #22d3ee;    
+    --status-warning: #fbbf24; 
+    --status-critical: #f43f5e; 
+    
+    
     --grad-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
 
-/* Global Reset & Background */
+
 html, body {
     height: 100%;
     margin: 0;
@@ -38,7 +35,7 @@ html, body {
 
 body {
     background-color: var(--bg-dark);
-    /* Subtle radial gradients for depth */
+    
     background-image: 
         radial-gradient(circle at 15% 50%, rgba(34, 211, 238, 0.05), transparent 25%),
         radial-gradient(circle at 85% 30%, rgba(118, 75, 162, 0.05), transparent 25%);
@@ -48,7 +45,7 @@ body {
     flex-direction: column;
 }
 
-/* Login Screen */
+
 .login-screen {
   display: flex;
   justify-content: center;
@@ -60,7 +57,7 @@ body {
     radial-gradient(circle at 85% 30%, rgba(118, 75, 162, 0.05), transparent 25%);
 }
 
-/* App Container */
+
 .app-container {
   display: flex;
   flex-direction: column;
@@ -154,7 +151,7 @@ body {
   font-size: 14px;
 }
 
-/* Header */
+
 header {
   display: flex;
   justify-content: space-between;
@@ -250,7 +247,7 @@ header h1 {
   box-shadow: 0 4px 12px rgba(244, 63, 94, 0.2);
 }
 
-/* Main Layout */
+
 main {
   padding: 20px;
   display: grid;
@@ -262,7 +259,7 @@ main {
   overflow-x: hidden;
 }
 
-/* Glass Panel Component - Apply to Cards, Sidebar, Modal */
+
 .card, .panel, .sidebar, .modal-content, .glass-panel,
 #devices-panel, #charts-panel {
     background: var(--glass-bg) !important;
@@ -274,7 +271,7 @@ main {
     color: var(--text-primary) !important;
 }
 
-/* Devices Panel */
+
 #devices-panel {
   padding: 16px;
   display: flex;
@@ -421,7 +418,7 @@ main {
   font-weight: 700;
 }
 
-/* Device Section Dropdown Styling */
+
 .device-section-select {
   background: rgba(30, 41, 59, 0.8);
   border: 1.5px solid rgba(100, 116, 139, 0.6);
@@ -489,7 +486,7 @@ main {
   font-weight: 700;
 }
 
-/* Online/Offline */
+
 .status-online { 
   color: var(--status-safe) !important;
   text-shadow: 0 0 8px rgba(34, 211, 238, 0.4);
@@ -502,7 +499,7 @@ main {
   font-weight: 700;
 }
 
-/* Charts Panel */
+
 #charts-panel {
   padding: 16px;
   display: flex;
@@ -541,7 +538,7 @@ main {
   align-items: center;
 }
 
-/* Sidebar alerts (compact) */
+
 .sidebar-alerts {
   margin-top: 12px;
   border-radius: 10px;
@@ -597,7 +594,7 @@ main {
   color: var(--text-secondary);
 }
 
-/* Typography Overrides */
+
 h1, h2, h3, h4, h5, h6 {
     color: var(--text-primary);
     font-weight: 300;
@@ -608,14 +605,14 @@ p, span, div, label {
     color: var(--text-secondary);
 }
 
-/* High Contrast Text for Important Data (dB levels) */
+
 .value, .highlight, .status-text, strong {
     color: var(--text-primary);
     font-weight: 600;
     text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
 }
 
-/* Modern Buttons */
+
 button, .btn {
     background: rgba(255, 255, 255, 0.05);
     border: var(--glass-border);
@@ -631,7 +628,7 @@ button:hover, .btn:hover {
     transform: translateY(-1px);
 }
 
-/* Status Colors with Glow */
+
 .status-warning {
   color: var(--status-warning) !important;
   text-shadow: 0 0 8px rgba(251, 191, 36, 0.4);
@@ -642,12 +639,12 @@ button:hover, .btn:hover {
   text-shadow: 0 0 8px rgba(244, 63, 94, 0.4);
 }
 
-/* Chart Canvas Glow */
+
 canvas {
     filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
 }
 
-/* Footer */
+
 footer {
   padding: 12px 20px;
   font-size: 13px;
@@ -658,7 +655,7 @@ footer {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* Neon Chart Styles */
+
 .chart-wrap {
   flex: 1;
   display: flex;
@@ -705,7 +702,7 @@ canvas#noiseChart {
   border-radius: 12px;
 }
 
-/* Scrollbar Styling */
+
 .devices-grid::-webkit-scrollbar, .sidebar-alerts::-webkit-scrollbar {
   width: 10px;
 }
@@ -719,7 +716,7 @@ canvas#noiseChart {
   background: transparent;
 }
 
-/* Chart scrollbars - Live Noise, Daily, Monthly */
+
 .chart-wrap::-webkit-scrollbar, 
 .daily-monthly-container::-webkit-scrollbar,
 .chart-subcard::-webkit-scrollbar {
@@ -750,7 +747,7 @@ canvas#noiseChart {
   border-radius: 8px;
 }
 
-/* Tabs */
+
 .tabs {
   display: flex;
   gap: 8px;
@@ -775,7 +772,7 @@ canvas#noiseChart {
   box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
 }
 
-/* Panel title */
+
 .panel-title {
   margin: 0 12px 0 0;
   font-size: 16px;
@@ -783,7 +780,7 @@ canvas#noiseChart {
   font-weight: 600;
 }
 
-/* Dashboard top section - Noise Summary */
+
 .dashboard-top-section {
   display: flex;
   gap: 18px;
@@ -792,7 +789,7 @@ canvas#noiseChart {
 }
 
 .noise-summary-wrapper {
-  display: none; /* Deprecated - wrapper removed */
+  display: none; 
 }
 
 .noise-summary-card {
@@ -889,7 +886,7 @@ canvas#noiseChart {
   color: var(--text-primary);
 }
 
-/* sidebar nav */
+
 .sidebar-nav ul {
   list-style: none;
   padding: 0;
@@ -913,7 +910,7 @@ canvas#noiseChart {
   box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
 }
 
-/* History view */
+
 .history-view {
   display: flex;
   gap: 14px;
@@ -928,7 +925,7 @@ canvas#noiseChart {
   padding: 12px;
 }
 
-/* Dashboard view stacked charts */
+
 .dashboard-view {
   width: 100%;
   display: flex;
@@ -949,7 +946,7 @@ canvas#noiseChart {
   flex-shrink: 0;
 }
 
-/* Daily and Monthly container - side by side */
+
 .daily-monthly-container {
   padding: 18px;
   margin-top: 12px;
@@ -983,7 +980,7 @@ canvas#noiseChart {
   max-height: 250px !important;
 }
 
-/* Canvas sizing for better fit */
+
 .chart-card canvas {
   width: 100% !important;
   height: 300px !important;
@@ -1002,12 +999,12 @@ canvas#noiseChart {
   }
 }
 
-/* highlight high noise bars */
+
 .high-bar {
   background: rgba(244, 63, 94, 0.3);
 }
 
-/* Utility Classes */
+
 .muted {
   color: var(--text-secondary);
 }
@@ -1273,7 +1270,7 @@ canvas#noiseChart {
     font-size: 14px;
   }
 }
-}
+
 
 .alert-btn-secondary:hover {
   background: rgba(255, 255, 255, 0.1);
@@ -1284,7 +1281,7 @@ canvas#noiseChart {
 .alert-btn-secondary:active {
   background: rgba(255, 255, 255, 0.08);
 }
-/* ==================== WiFi Panel Styles ==================== */
+
 
 .wifi-quick-btn {
   position: fixed;
@@ -1593,7 +1590,7 @@ canvas#noiseChart {
   50% { opacity: 1; }
 }
 
-/* ==================== Reports Styles ==================== */
+
 
 .sidebar-reports {
   display: none;
@@ -1684,12 +1681,12 @@ canvas#noiseChart {
   font-style: italic;
 }
 
-/* Alternate row styling */
+
 .reports-data-table tbody tr:nth-child(even) {
   background-color: rgba(34, 211, 238, 0.02);
 }
 
-/* Table scrollbar styling */
+
 .table-wrapper::-webkit-scrollbar {
   height: 8px;
 }
@@ -1724,7 +1721,7 @@ canvas#noiseChart {
   }
 }
 
-/* Feedback Buttons */
+
 .feedback-buttons {
   display: flex;
   gap: 0.5rem;
@@ -1761,7 +1758,7 @@ canvas#noiseChart {
   color: var(--status-critical);
 }
 
-/* Corrected Type Input */
+
 .corrected-type-input {
   padding: 0.5rem;
   background-color: rgba(255, 255, 255, 0.05);
@@ -1787,7 +1784,7 @@ canvas#noiseChart {
   opacity: 0.6;
 }
 
-/* ==================== Settings View Styles ==================== */
+
 
 #settings-view {
   display: flex;
@@ -1918,7 +1915,7 @@ canvas#noiseChart {
   box-shadow: 0 0 8px rgba(34, 211, 238, 0.2);
 }
 
-/* Toggle Switch */
+
 .toggle-switch {
   position: relative;
   display: inline-block;
@@ -2012,7 +2009,7 @@ input:checked + .toggle-slider:before {
   border-color: rgba(255, 255, 255, 0.2);
 }
 
-/* Sidebar settings area */
+
 #sidebar-settings {
   padding: 16px;
   border-radius: 10px;
@@ -2053,3 +2050,4 @@ input:checked + .toggle-slider:before {
     min-width: auto;
   }
 }
+
